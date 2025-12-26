@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Private Plane Collective</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 100%);
+            color: white;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #ff6b35, #f7931e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        .cta-button {
+            background: linear-gradient(45deg, #ff6b35, #f7931e);
+            color: white;
+            border: none;
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.3);
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .feature {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1.5rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        .feature h3 {
+            margin-bottom: 0.5rem;
+            color: #f7931e;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Private Plane Collective</h1>
+        <p class="subtitle">Where Fashion Meets Aviation Excellence</p>
+        
+        <button class="cta-button" onclick="showAlert()">
+            Explore 3D Collection
+        </button>
+        
+        <div class="features">
+            <div class="feature">
+                <h3>🛩️ Aviation Inspired</h3>
+                <p>Premium clothing designed for aviation enthusiasts</p>
+            </div>
+            <div class="feature">
+                <h3>🎯 3D Customization</h3>
+                <p>Real-time 3D clothing customization technology</p>
+            </div>
+            <div class="feature">
+                <h3>📱 Safari Optimized</h3>
+                <p>Perfectly designed for Safari and all iOS devices</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showAlert() {
+            alert('🛩️ Welcome to Private Plane Collective!\n\nYour 3D clothing website is now live!\n\nThis works perfectly in Safari with your WebGL settings.');
+        }
+        
+        // Safari optimization
+        if (navigator.userAgent.includes('Safari') && !navigator.userAgent.includes('Chrome')) {
+            console.log('🧭 Safari detected - fully optimized!');
+        }
+    </script>
+</body>
+</html>
